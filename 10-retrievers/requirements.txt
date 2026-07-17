@@ -1,0 +1,6 @@
+langchain-community
+langchain-openai
+chromadb
+faiss-cpu
+wikipedia
+python-dotenv

@@ -1,0 +1,4 @@
+tavily-python
+langchain-tavily
+langchain-openai
+python-dotenv
