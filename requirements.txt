@@ -1,0 +1,10 @@
+# Core dependencies for all GenAI projects
+langchain
+langchain-openai
+langchain-community
+langchain-anthropic
+langchain-tavily
+langgraph
+python-dotenv
+openai
+tiktoken
